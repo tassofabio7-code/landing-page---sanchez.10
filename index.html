@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sanchez Cell - " />
+  <title>Sanchez Cell</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container">
+      <img src="imgs/sanchez_cell-Photoroom.png" alt="Logo Sanchez Cell." class="logo" />
+      <nav>
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <h1>SANCHEZ CELL</h1>
+
+      <!-- Nova seção "Quem Somos" -->
+      <div class="quem-somos">
+        <h3>Quem Somos</h3>
+        <p>Somos uma assistência técnica especializada em celulares, oferecendo rapidez, qualidade e garantia em todos os serviços.</p>
+      </div>
+
+      <p>Consertamos seu celular rápido, com qualidade e garantia.</p>
+      <a href="#contato" class="btn hero-btn">Solicitar Orçamento</a>
+    </div>
+  </section>
+
+  <!-- Seção de Serviços -->
+  <section id="servicos" class="servicos">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="imgs/Arrumar_tela_de_celular__voce_sabia_que_da_pra_trocar_so_o_vidro_-1024x576.webp" alt="Troca de Tela" />
+          <h3>Troca de Tela</h3>
+          <p>Troca de telas quebradas com peças originais e garantia.</p>
+        </div>
+        <div class="card">
+          <img src="imgs/recuperacao-de-placa.png" alt="Conserto de Placa" />
+          <h3>Conserto de Placa</h3>
+          <p>Reparo de placas com equipamentos de última geração.</p>
+        </div>
+        <div class="card">
+          <img src="imgs/problemas-com-bateria.jpg" alt="Substituição de Peças" />
+          <h3>Substituição de Peças</h3>
+          <p>Baterias, câmeras, botões e outros componentes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Contato -->
+  <section id="contato" class="contato">
+    <div class="container">
+      <h2>Solicite um Orçamento</h2>
+      <form id="form-orcamento">
+        <input type="text" id="nome" placeholder="Seu nome" required />
+        <input type="text" id="whatsapp" placeholder="Seu WhatsApp" required />
+        <input type="text" id="marca" placeholder="Modelo do aparelho" required />
+        <select id="problema" required>
+          <option value="">Selecione o tipo de defeito</option>
+          <option value="Troca de Tela">Troca de Tela</option>
+          <option value="Troca de Bateria">Troca de Bateria</option>
+          <option value="Lente da Câmera">Lente da Câmera</option>
+          <option value="Placa">Problema na Placa</option>
+          <option value="Botões">Botões</option>
+          <option value="Conector de Carga">Conector de Carga</option>
+          <option value="Outros">Outros</option>
+        </select>
+        <textarea id="mensagem" placeholder="Descreva o problema" required></textarea>
+        <button type="submit" class="btn">Enviar Solicitação</button>
+      </form>
+      <div class="mapa">
+        <img src="imgs/2022-05-10.webp" alt="Localização da Loja" />
+        <p>Endereço: Comercial Monte Serrano - Av. Serrano Santo Antônio, 629 - Sala 12 - Serrano, Caxias do Sul - RS, 95059-260</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botões flutuantes -->
+  <a href="https://www.instagram.com/sanchez.stanislao/" target="_blank" class="float-button instagram-float">
+    <img src="imgs/87390.png" alt="Instagram" />
+  </a>
+
+  <a href="https://wa.me/555493631112" target="_blank" class="float-button whatsapp-float">
+    <img src="imgs/logo whats-Photoroom.png" alt="WhatsApp" />
+  </a>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 Sanchez Cell. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
